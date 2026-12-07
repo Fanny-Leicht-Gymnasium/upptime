@@ -13,7 +13,9 @@ sites:
     url: https://sani.fanny-leicht.de/
   - name: Schulsanitätsdienst Alarm API
     url: https://api-sani.fanny-leicht.de/system/health
-
+secrets:
+  - DSB_URL
+  
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
   # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
