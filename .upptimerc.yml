@@ -5,6 +5,14 @@ repo: upptime # The name of this repository
 sites:
   - name: Fanny Homepage
     url: https://www.fanny-leicht.de
+  - name: Test Fanny Homepage
+    url: https://spielplatz.fanny-leicht.de/
+  - name: Digitales Schwarzes Brett
+    url: $DSB_URL
+  - name: Schulsanitätsdienst Alarm System
+    url: https://sani.fanny-leicht.de/
+  - name: Schulsanitätsdienst Alarm API
+    url: https://api-sani.fanny-leicht.de/system/health
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
