@@ -12,7 +12,9 @@ sites:
   - name: Schulsanitätsdienst Alarm System
     url: https://sani.fanny-leicht.de/
   - name: Schulsanitätsdienst Alarm API
-    url: https://api-sani.fanny-leicht.de/system/health
+    url: https://api-sani.fanny-leicht.de/system/health/api
+  - name: Schulsanitätsdienst Alarm Telefon
+    url: https://api-sani.fanny-leicht.de/system/health/module
 secrets:
   - DSB_URL
   
