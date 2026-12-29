@@ -4,21 +4,22 @@
     "url": "https://www.fanny-leicht.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.fanny-leicht.de.ico",
     "slug": "fanny-homepage",
-    "status": "up",
-    "uptime": "98.30%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "98.31%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.30%",
+    "uptimeYear": "98.31%",
     "time": 843,
     "timeDay": 978,
-    "timeWeek": 763,
-    "timeMonth": 835,
+    "timeWeek": 777,
+    "timeMonth": 839,
     "timeYear": 843,
     "dailyMinutesDown": {
       "2026-10-23": 1047,
       "2026-10-22": 1440,
-      "2026-10-21": 389
+      "2026-10-21": 389,
+      "2026-12-29": 1
     }
   },
   {
@@ -26,89 +27,99 @@
     "url": "https://spielplatz.fanny-leicht.de/",
     "icon": "https://icons.duckduckgo.com/ip3/spielplatz.fanny-leicht.de.ico",
     "slug": "test-fanny-homepage",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1193,
     "timeDay": 1212,
-    "timeWeek": 910,
+    "timeWeek": 918,
     "timeMonth": 1193,
     "timeYear": 1193,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-29": 1
+    }
   },
   {
     "name": "Digitales Schwarzes Brett",
     "url": "$DSB_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "digitales-schwarzes-brett",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 533,
     "timeDay": 710,
-    "timeWeek": 500,
+    "timeWeek": 508,
     "timeMonth": 533,
     "timeYear": 533,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-29": 1
+    }
   },
   {
     "name": "Schulsanitätsdienst Alarm System",
     "url": "https://sani.fanny-leicht.de/",
     "icon": "https://icons.duckduckgo.com/ip3/sani.fanny-leicht.de.ico",
     "slug": "schulsanitaetsdienst-alarm-system",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 542,
     "timeDay": 732,
-    "timeWeek": 521,
+    "timeWeek": 543,
     "timeMonth": 542,
     "timeYear": 542,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-29": 1
+    }
   },
   {
     "name": "Schulsanitätsdienst Alarm API",
     "url": "https://api-sani.fanny-leicht.de/system/health/api",
     "icon": "https://icons.duckduckgo.com/ip3/api-sani.fanny-leicht.de.ico",
     "slug": "schulsanitaetsdienst-alarm-api",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 511,
     "timeDay": 721,
-    "timeWeek": 474,
+    "timeWeek": 481,
     "timeMonth": 511,
     "timeYear": 511,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-29": 0
+    }
   },
   {
     "name": "Schulsanitätsdienst Alarm Telefon",
     "url": "https://api-sani.fanny-leicht.de/system/health/module",
     "icon": "https://icons.duckduckgo.com/ip3/api-sani.fanny-leicht.de.ico",
     "slug": "schulsanitaetsdienst-alarm-telefon",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 362,
     "timeDay": 452,
-    "timeWeek": 362,
+    "timeWeek": 370,
     "timeMonth": 362,
     "timeYear": 362,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-29": 0
+    }
   }
 ]
